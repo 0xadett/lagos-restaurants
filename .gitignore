@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
