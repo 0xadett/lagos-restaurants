@@ -14,7 +14,7 @@ $envFile = Join-Path $PSScriptRoot ".env"
 if (-not (Test-Path $envFile)) { $envFile = Join-Path (Split-Path $PSScriptRoot) ".env" }
 if (Test-Path $envFile) {
     Get-Content $envFile | ForEach-Object {
-        if ($_ -match "^\s*HUNTER_API_KEY\s*=\s*(.+)$") { $ApiKey = $Matches[1].Trim() }
+        if ($_ -match "^\s*HUNTER_API_KEY\s*=\s*(.+)$") { $script:ApiKey = $Matches[1].Trim() }
     }
 }
 if (-not $ApiKey) {
