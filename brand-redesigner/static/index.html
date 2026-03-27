@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrandXtract | Automate Restaurant Redesigns</title>
+    <!-- Modern Typography Requirements -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    <div class="container">
+        <header>
+            <h1 class="gradient-text">BrandXtract</h1>
+            <p class="subtitle">Extract vibes from IG, Generate premium landing pages with AI.</p>
+        </header>
+        
+        <main>
+            <!-- Step 1: Extraction -->
+            <section class="card" id="extraction-section">
+                <h2>1. Extract Brand DNA</h2>
+                <div class="input-group">
+                    <input type="text" id="url-input" placeholder="Paste Instagram URL (or any restaurant website)...">
+                    <button class="primary-btn" id="extract-btn">
+                        <span class="btn-text">Extract</span>
+                        <div class="loader hidden" id="extract-loader"></div>
+                    </button>
+                </div>
+                
+                <div class="error-msg hidden" id="extract-error"></div>
+                
+                <!-- Extraction Results Placeholder -->
+                <div class="results hidden" id="extraction-results">
+                    <h3>Extracted Vibe 🧬</h3>
+                    <div class="pill-group" id="brand-colors">
+                        <!-- Color pills inserted by JS -->
+                    </div>
+                    <div class="pill-group" id="brand-fonts">
+                        <!-- Font tags inserted by JS -->
+                    </div>
+                    <p id="brand-desc" class="muted-text"></p>
+                </div>
+            </section>
+
+            <!-- Step 2: Redesign Generation -->
+            <section class="card disabled-card" id="redesign-section">
+                <h2>2. AI Redesign</h2>
+                <p class="section-desc">Add instructions, or let Gemini creatively redesign based on the brand style.</p>
+                <textarea id="inspirations-input" rows="4" placeholder="E.g., Make it look like a high-end sushi bar in Tokyo, dark mode, moody lighting..."></textarea>
+                
+                <button class="primary-btn pulse-glow" id="generate-btn" disabled>
+                    <span class="btn-text">Generate Prototype website</span>
+                    <div class="loader hidden" id="generate-loader"></div>
+                </button>
+                <div class="error-msg hidden" id="generate-error"></div>
+            </section>
+            
+            <!-- Step 3: Preview -->
+            <section class="card full-width hidden preview-card" id="preview-section">
+                <div class="preview-header">
+                    <h2>Generated Website</h2>
+                    <button class="secondary-btn" id="open-new-tab-btn">Open Full Screen</button>
+                </div>
+                <iframe id="preview-iframe" src="" frameborder="0"></iframe>
+            </section>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

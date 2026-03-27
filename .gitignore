@@ -11,3 +11,12 @@ Desktop.ini
 *.swp
 *.swo
 *~
+
+# Dependencies
+node_modules/
+dist/
+node-portable/
+node-v20/
+
+# Agent
+.agent/
